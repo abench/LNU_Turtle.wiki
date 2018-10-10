@@ -1,5 +1,5 @@
 # Classification
-![3D modelling software classification picture](https://github.com/ldemk/LNU_Turtle/blob/master/pic/3D_modelling_software.png)
+![3D modelling software classification picture](https://github.com/abench/LNU_Turtle/blob/master/pic/3D_modelling_software.png)
 
 # OpenSCAD
 [OpenSCAD](http://www.openscad.org/index.html) is code based 3D modelling software, popular among 3D printing enthusiasts.
