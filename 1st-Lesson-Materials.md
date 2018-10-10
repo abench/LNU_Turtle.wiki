@@ -1,6 +1,6 @@
 Нагадую Вам кілька корисних лінків із матеріалів попередньої лекції.
 
-GitHub проекту - https://github.com/ldemk/LNU_Turtle
+GitHub проекту - https://github.com/abench/LNU_Turtle
 
 Перший запуск докера із ROS та підтримкою TurtleBot -  
 
