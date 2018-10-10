@@ -2,8 +2,9 @@
 
 GitHub проекту - https://github.com/ldemk/LNU_Turtle
 
-Перший запуск докера із ROS та підтримкою TurtleBot -  sudo docker run -it --name lnu_turtle_dev -p 8080:8080 -p 8090:8090 -p 9090:9090 -e DISPLAY -e LOCAL_USER_ID=$(id -u) -v /tmp/.X11-unix:/tmp/.X11-unix:rw lyubomyrd/lnu_turtle:latest
-Наступні запуски - sudo docker start lnu_turtle_dev
+Перший запуск докера із ROS та підтримкою TurtleBot -  
+`sudo docker run -it --name lnu_turtle_dev -p 8080:8080 -p 8090:8090 -p 9090:9090 -e DISPLAY -e LOCAL_USER_ID=$(id -u) -v /tmp/.X11-unix:/tmp/.X11-unix:rw lyubomyrd/lnu_turtle:latest`
+Наступні запуски - `sudo docker start lnu_turtle_dev`
 
 Довідкові матеріали
 
